@@ -15,7 +15,7 @@ Part of the code implementation refers to the repository [NeurTV](https://github
 
 # 🛰️ Running QTFR-STSVTV
 
-Simply open the main running file and run it to achieve the desired color video recovery performance.
+Simply open the Continue_SVTV3D running file and run it to achieve the desired color video recovery performance.
 
 # 📖 Article
 
