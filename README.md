@@ -17,8 +17,6 @@ Part of the code implementation refers to the repository [NeurTV](https://github
 
 Simply open the main running file and run it to achieve the desired color video recovery performance.
 
-
-
 # 📖 Article
 
 For more details about the methodology and experimental results, please refer to the paper:
